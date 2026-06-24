@@ -1,0 +1,22 @@
+{
+  "name": "budget-planner",
+  "version": "1.0.0",
+  "description": "Budget Planner Application",
+  "main": "index.js",
+  "scripts": {
+    "start": "concurrently \"cd server && node server.js\" \"cd client && react-scripts start\"",
+    "server": "cd server && node server.js",
+    "client": "cd client && react-scripts start",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "budget",
+    "planner",
+    "finance"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

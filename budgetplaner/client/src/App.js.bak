@@ -1,0 +1,19 @@
+import React from 'react';
+import { AuthProvider } from './context/AuthContext';
+import './App.css';
+
+function App() {
+  return (
+    <AuthProvider>
+      <div className="App">
+        <header className="App-header">
+          <h1>Budget Planner</h1>
+          <p>Welcome to the Budget Planner application!</p>
+          <p>Server is running at: <a href="http://localhost:3001/api/expenses" target="_blank" rel="noopener noreferrer">http://localhost:3001/api/expenses</a></p>
+        </header>
+      </div>
+    </AuthProvider>
+  );
+}
+
+export default App;
